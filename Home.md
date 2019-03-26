@@ -1,10 +1,10 @@
 
 ***
-Welcome to the Test wiki!
+Wiki pour apprendre à utiliser les bibliothèque suivantes : 
+-PS2MouseEgab
+-ReperageBaseRoulante
 
-C'est un wiki pour aprendre à lire youhouh !!
-
-Voilà. On peut mettre des liens por apprendre à lire [ici](https://github.com/raphaelGerin/Test/wiki/Comment-lire-%3F)!
+On peut mettre des liens [ici](https://github.com/raphaelGerin/Test/wiki/Comment-lire-%3F)!
 
 ***
 >
