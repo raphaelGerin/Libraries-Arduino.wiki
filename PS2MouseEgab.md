@@ -2,6 +2,7 @@
 ## Documentation
 
 Voici les méthodes de la classe PS2MouseEgab :
+
     * actualiserPosition() : permet d'actualiser la position de la souris dans le repère (x,y) de la souris (ne renvoie rien)
     * getPositionX() : Renvoie un float qui est la position selon x dans le repère de la souris
     * getPositionY() : Renvoie un float qui est la position selon y dans le repère de la souris
